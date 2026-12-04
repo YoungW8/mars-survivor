@@ -4,9 +4,9 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#202521"><title>Meridian Survivor — Место крушения</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-mZ9waPnO.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-D4-R2rTB.js">
-  <link rel="stylesheet" crossorigin href="./assets/index--3tWARNW.css">
+  <script type="module" crossorigin src="./assets/index-Cdn0XUR4.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-D758hx7H.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BYrfleP9.css">
 </head>
 <body>
   <canvas id="view" aria-label="Марсианская котловина и место крушения"></canvas>
@@ -16,7 +16,8 @@
       <svg viewBox="0 0 40 34" aria-hidden="true"><path d="M1 30 17 3h7L8 30zm13 0 12-20 13 20h-8l-5-8-5 8z"/></svg>
       <b>MERIDIAN</b><span>SURVIVOR</span>
     </button>
-    <button id="pause" aria-label="Пауза" title="Пауза (Esc)">Ⅱ</button>
+    <select id="sector" aria-label="Перейти в сектор" hidden></select>
+    <button id="pause" aria-label="Пауза и настройки" title="Пауза и настройки">Ⅱ</button>
   </header>
   <section class="brief"><div class="tag">ПОЛЕВОЙ ЖУРНАЛ <span>/ A1</span></div>
     <h1 id="objective" aria-live="polite">Подберите мультитул</h1>
@@ -26,14 +27,38 @@
   </section>
   <div id="container-marker" aria-hidden="true" hidden>▼</div>
   <div id="stick" aria-label="Джойстик движения"><div></div></div>
+  <button id="ride" hidden>Выйти · E</button>
+  <section id="vehicle-actions" class="range-station" aria-labelledby="vehicle-name" hidden>
+    <div class="vehicle-head"><strong id="vehicle-name"></strong><span id="vehicle-weight"></span></div>
+    <div class="vehicle-choices">
+      <button id="cargo-load" aria-label="Погрузить из рюкзака в отсек">
+        <svg viewBox="0 0 32 28" aria-hidden="true"><path class="veh-box" d="M4 13v11h24V13M4 24h24"/><path class="veh-arrow" d="M16 3v14m-5-5 5 5 5-5"/></svg>
+        <span>Погрузить</span>
+      </button>
+      <button id="cargo-unload" aria-label="Выгрузить из отсека в рюкзак">
+        <svg viewBox="0 0 32 28" aria-hidden="true"><path class="veh-box" d="M4 14v10h24V14M4 24h24"/><path class="veh-arrow" d="M16 17V3m-5 5 5-5 5 5"/></svg>
+        <span>Выгрузить</span>
+      </button>
+      <button id="vehicle-board" aria-label="Сесть в транспорт" title="Сесть в транспорт (E)" aria-keyshortcuts="E">
+        <svg viewBox="0 0 32 28" aria-hidden="true"><circle cx="14" cy="5" r="3" fill="#eab56b"/><path class="veh-arrow" d="m13 11 2 6h7l4 7"/><path class="veh-box" d="m7 10 3 12h10"/></svg>
+        <span>Сесть</span>
+      </button>
+    </div>
+  </section>
+  <aside id="storage" aria-labelledby="storage-summary" hidden>
+    <strong id="storage-summary"></strong><p id="storage-contents"></p>
+  </aside>
   <footer>
     <div><div class="tag"><i></i> <span id="status-label">ОРИЕНТИР</span></div><strong id="landmark">Мультитул</strong></div>
+    <button id="pack" aria-controls="storage" hidden></button>
     <div class="suit"><div class="tag" id="air-status">EVA / 07</div>O₂ &nbsp;<span id="oxygen">100%</span></div>
   </footer>
   <div id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialog-title">
-    <div class="tag">ПОЛЕВОЙ ЖУРНАЛ / A1</div><h2 id="dialog-title">Пауза</h2>
+    <div class="tag">ПОЛЕВОЙ ЖУРНАЛ / A1</div><h2 id="dialog-title">Пауза и настройки</h2>
+    <button id="camera-mode" aria-pressed="false">Камера · Изометрия</button>
     <p id="controls">WASD или стрелки — бег. Удерживайте Shift для ходьбы.</p>
     <button id="resume">Продолжить</button><button id="restart">Вернуться к старту</button>
+    <a id="mode-link" href="?mode=range">Открыть полигон механик</a>
   </section></div>
-  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Загрузка места крушения…</span></div>
+  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Загрузка места крушения…</span></div>
 </body></html>
