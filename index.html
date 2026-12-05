@@ -2,14 +2,14 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#202521"><title>Meridian Survivor — Место крушения</title>
+  <meta name="theme-color" content="#202521"><title>Meridian Survivor — Экспедиция</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-DT5sRJ23.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-D758hx7H.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BYrfleP9.css">
+  <script type="module" crossorigin src="./assets/index-BZ1AK2Bl.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-BfDHA0IK.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-tNNGwiVN.css">
 </head>
 <body>
-  <canvas id="view" aria-label="Марсианская котловина и место крушения"></canvas>
+  <canvas id="view" aria-label="Место посадки экспедиции"></canvas>
   <div class="vignette"></div>
   <header>
     <button class="brand" id="reset-cheat" title="Три нажатия — вернуться к старту" aria-label="Meridian Survivor. Три нажатия для возврата к старту">
@@ -20,14 +20,14 @@
     <button id="pause" aria-label="Пауза и настройки" title="Пауза и настройки">Ⅱ</button>
   </header>
   <section class="brief"><div class="tag">ПОЛЕВОЙ ЖУРНАЛ <span>/ A1</span></div>
-    <h1 id="objective" aria-live="polite">Подберите мультитул</h1>
-    <p id="hint">Подойдите к лучу.</p>
+    <h1 id="objective" aria-live="polite">Аварийная посадка</h1>
+    <p id="hint" hidden></p>
     <div id="cut" hidden><label for="cut-meter"><span id="work-label">Резка шва</span> <span id="cut-percent"></span></label>
       <progress id="cut-meter" max="100" value="0"></progress></div>
+    <button id="ride" hidden>Выйти · E</button>
   </section>
   <div id="container-marker" aria-hidden="true" hidden>▼</div>
   <div id="stick" aria-label="Джойстик движения"><div></div></div>
-  <button id="ride" hidden>Выйти · E</button>
   <section id="vehicle-actions" class="range-station" aria-labelledby="vehicle-name" hidden>
     <div class="vehicle-head"><strong id="vehicle-name"></strong><span id="vehicle-weight"></span></div>
     <div class="vehicle-choices">
@@ -49,16 +49,16 @@
     <strong id="storage-summary"></strong><p id="storage-contents"></p>
   </aside>
   <footer>
-    <div><div class="tag"><i></i> <span id="status-label">ОРИЕНТИР</span></div><strong id="landmark">Мультитул</strong></div>
+    <div><div class="tag"><i></i> <span id="status-label">ЭКСПЕДИЦИЯ</span></div><strong id="landmark">Место посадки</strong></div>
     <button id="pack" aria-controls="storage" hidden></button>
     <div class="suit"><div class="tag" id="air-status">EVA / 07</div>O₂ &nbsp;<span id="oxygen">100%</span></div>
   </footer>
+  <button id="subtitle" hidden aria-keyshortcuts="Enter Space"><strong id="subtitle-speaker"></strong><span id="subtitle-line" aria-live="polite"></span><small>Далее ▸</small></button>
   <div id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialog-title">
     <div class="tag">ПОЛЕВОЙ ЖУРНАЛ / A1</div><h2 id="dialog-title">Пауза и настройки</h2>
-    <button id="camera-mode" aria-pressed="false">Камера · Изометрия</button>
     <p id="controls">WASD или стрелки — бег. Удерживайте Shift для ходьбы.</p>
     <button id="resume">Продолжить</button><button id="restart">Вернуться к старту</button>
     <a id="mode-link" href="?mode=range">Открыть полигон механик</a>
   </section></div>
-  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Загрузка места крушения…</span></div>
+  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Загрузка долины…</span></div>
 </body></html>
