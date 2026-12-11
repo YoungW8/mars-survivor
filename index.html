@@ -1,64 +1,70 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#202521"><title>Meridian Survivor — Экспедиция</title>
+  <meta name="theme-color" content="#202521"><title>Meridian Survivor — Expedition</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BZ1AK2Bl.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-BfDHA0IK.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-tNNGwiVN.css">
+  <script type="module" crossorigin src="./assets/index-BA7oQjSr.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-pKmlBZu2.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BxKyRd_S.css">
 </head>
 <body>
-  <canvas id="view" aria-label="Место посадки экспедиции"></canvas>
+  <canvas id="view" aria-label="Expedition landing site"></canvas>
   <div class="vignette"></div>
   <header>
-    <button class="brand" id="reset-cheat" title="Три нажатия — вернуться к старту" aria-label="Meridian Survivor. Три нажатия для возврата к старту">
-      <svg viewBox="0 0 40 34" aria-hidden="true"><path d="M1 30 17 3h7L8 30zm13 0 12-20 13 20h-8l-5-8-5 8z"/></svg>
-      <b>MERIDIAN</b><span>SURVIVOR</span>
-    </button>
-    <select id="sector" aria-label="Перейти в сектор" hidden></select>
-    <button id="pause" aria-label="Пауза и настройки" title="Пауза и настройки">Ⅱ</button>
+
+    <select id="sector" aria-label="Select sector" hidden></select>
+    <button id="pause" aria-label="Pause and settings" title="Pause and settings">Ⅱ</button>
   </header>
-  <section class="brief"><div class="tag">ПОЛЕВОЙ ЖУРНАЛ <span>/ A1</span></div>
-    <h1 id="objective" aria-live="polite">Аварийная посадка</h1>
+  <div class="hud-left"><section class="brief">
+    <h1><span id="quest-art" aria-hidden="true">◆</span><span id="objective" aria-live="polite">Landing</span></h1>
     <p id="hint" hidden></p>
-    <div id="cut" hidden><label for="cut-meter"><span id="work-label">Резка шва</span> <span id="cut-percent"></span></label>
+    <div id="cut" hidden><label for="cut-meter"><span id="work-label">Cutting seam</span> <span id="cut-percent"></span></label>
       <progress id="cut-meter" max="100" value="0"></progress></div>
-    <button id="ride" hidden>Выйти · E</button>
+    <button id="ride" hidden>Exit · E</button>
   </section>
+    <div class="suit" aria-label="Suit status">
+      <div class="gauge hp"><b>HP</b><meter min="0" max="100" value="100" aria-label="Health"></meter><strong>100</strong></div>
+      <div class="gauge air"><b>O₂</b><meter id="oxygen-meter" min="0" max="100" value="100" aria-label="Oxygen"></meter><strong id="oxygen">100</strong></div>
+      <span id="air-status" role="status"></span></div>
+  </div>
   <div id="container-marker" aria-hidden="true" hidden>▼</div>
-  <div id="stick" aria-label="Джойстик движения"><div></div></div>
+  <div id="stick" aria-label="Movement stick"><div></div></div>
   <section id="vehicle-actions" class="range-station" aria-labelledby="vehicle-name" hidden>
     <div class="vehicle-head"><strong id="vehicle-name"></strong><span id="vehicle-weight"></span></div>
-    <div class="vehicle-choices">
-      <button id="cargo-load" aria-label="Погрузить из рюкзака в отсек">
+    <div id="vehicle-items"></div><div class="vehicle-choices">
+      <button id="cargo-load" aria-label="Load from backpack">
         <svg viewBox="0 0 32 28" aria-hidden="true"><path class="veh-box" d="M4 13v11h24V13M4 24h24"/><path class="veh-arrow" d="M16 3v14m-5-5 5 5 5-5"/></svg>
-        <span>Погрузить</span>
+        <span>Load</span>
       </button>
-      <button id="cargo-unload" aria-label="Выгрузить из отсека в рюкзак">
+      <button id="cargo-unload" aria-label="Unload into backpack">
         <svg viewBox="0 0 32 28" aria-hidden="true"><path class="veh-box" d="M4 14v10h24V14M4 24h24"/><path class="veh-arrow" d="M16 17V3m-5 5 5-5 5 5"/></svg>
-        <span>Выгрузить</span>
+        <span>Unload</span>
       </button>
-      <button id="vehicle-board" aria-label="Сесть в транспорт" title="Сесть в транспорт (E)" aria-keyshortcuts="E">
+      <button id="vehicle-board" aria-label="Ride" title="Ride (E)" aria-keyshortcuts="E">
         <svg viewBox="0 0 32 28" aria-hidden="true"><circle cx="14" cy="5" r="3" fill="#eab56b"/><path class="veh-arrow" d="m13 11 2 6h7l4 7"/><path class="veh-box" d="m7 10 3 12h10"/></svg>
-        <span>Сесть</span>
+        <span>Ride</span>
       </button>
     </div>
   </section>
   <aside id="storage" aria-labelledby="storage-summary" hidden>
-    <strong id="storage-summary"></strong><p id="storage-contents"></p>
+    <strong id="storage-summary"></strong><div id="storage-contents"></div>
   </aside>
   <footer>
-    <div><div class="tag"><i></i> <span id="status-label">ЭКСПЕДИЦИЯ</span></div><strong id="landmark">Место посадки</strong></div>
-    <button id="pack" aria-controls="storage" hidden></button>
-    <div class="suit"><div class="tag" id="air-status">EVA / 07</div>O₂ &nbsp;<span id="oxygen">100%</span></div>
+    <div><div class="tag"><i></i> <span id="status-label">EXPEDITION</span></div><strong id="landmark">Landing site</strong></div>
+    <button id="pack" aria-label="Backpack" aria-controls="storage" hidden></button>
+
   </footer>
-  <button id="subtitle" hidden aria-keyshortcuts="Enter Space"><strong id="subtitle-speaker"></strong><span id="subtitle-line" aria-live="polite"></span><small>Далее ▸</small></button>
+  <button id="subtitle" hidden aria-keyshortcuts="Enter Space"><strong id="subtitle-speaker"></strong><span id="subtitle-line" aria-live="polite"></span><small>▸</small></button>
   <div id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialog-title">
-    <div class="tag">ПОЛЕВОЙ ЖУРНАЛ / A1</div><h2 id="dialog-title">Пауза и настройки</h2>
-    <p id="controls">WASD или стрелки — бег. Удерживайте Shift для ходьбы.</p>
-    <button id="resume">Продолжить</button><button id="restart">Вернуться к старту</button>
-    <a id="mode-link" href="?mode=range">Открыть полигон механик</a>
+    <button class="brand" id="reset-cheat" title="Tap three times to restart" aria-label="Meridian Survivor. Tap three times to restart">
+      <svg viewBox="0 0 40 34" aria-hidden="true"><path d="M1 30 17 3h7L8 30zm13 0 12-20 13 20h-8l-5-8-5 8z"/></svg>
+      <b>MERIDIAN</b><span>SURVIVOR</span>
+    </button>
+    <h2 id="dialog-title">Paused</h2>
+    <p id="controls">WASD or arrows to move. Shift to walk.</p>
+    <button id="resume">Resume</button><button id="restart">Restart</button>
+    <a id="mode-link" href="?mode=range">Чит · Перейти на полигон</a>
   </section></div>
-  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Загрузка долины…</span></div>
+  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Loading valley…</span></div>
 </body></html>
