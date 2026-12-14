@@ -2,26 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#202521"><title>Meridian Survivor — Expedition</title>
+  <meta name="theme-color" content="#202521"><title>Meridian III · After the Fall</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BA7oQjSr.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-pKmlBZu2.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BxKyRd_S.css">
+  <script type="module" crossorigin src="./assets/index-mmTC0vdM.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-0iye8-Tw.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-YIiJb_PQ.css">
 </head>
 <body>
+  <main id="home" hidden>
+    <div class="brand3">
+      <div class="mission-no"><i></i>EXPEDITION <b>03</b></div>
+      <h1>MERIDIAN</h1>
+      <div class="season">AFTER THE FALL</div>
+    </div>
+    <div class="launch-panel">
+      <p id="prologue">Call orbit, build a base and bring the valley back to life.</p>
+      <button id="launch">Start expedition</button>
+      <a href="?mode=range">Training range</a>
+    </div>
+  </main>
   <canvas id="view" aria-label="Expedition landing site"></canvas>
+  <button id="skip-intro" hidden>Skip landing</button>
   <div class="vignette"></div>
   <header>
 
     <select id="sector" aria-label="Select sector" hidden></select>
     <button id="pause" aria-label="Pause and settings" title="Pause and settings">Ⅱ</button>
   </header>
-  <div class="hud-left"><section class="brief">
+  <div class="hud-left"><section class="brief" tabindex="0" role="button" aria-label="Face the target">
     <h1><span id="quest-art" aria-hidden="true">◆</span><span id="objective" aria-live="polite">Landing</span></h1>
     <p id="hint" hidden></p>
     <div id="cut" hidden><label for="cut-meter"><span id="work-label">Cutting seam</span> <span id="cut-percent"></span></label>
       <progress id="cut-meter" max="100" value="0"></progress></div>
-    <button id="ride" hidden>Exit · E</button>
+    <button id="ride" hidden>Get off</button>
   </section>
     <div class="suit" aria-label="Suit status">
       <div class="gauge hp"><b>HP</b><meter min="0" max="100" value="100" aria-label="Health"></meter><strong>100</strong></div>
@@ -55,16 +68,30 @@
     <button id="pack" aria-label="Backpack" aria-controls="storage" hidden></button>
 
   </footer>
-  <button id="subtitle" hidden aria-keyshortcuts="Enter Space"><strong id="subtitle-speaker"></strong><span id="subtitle-line" aria-live="polite"></span><small>▸</small></button>
+  <aside id="field-tip" role="status" hidden><span aria-hidden="true"></span><b></b></aside>
+  <div id="beacon-panel" class="range-station" hidden>
+    <button id="craft-beacon" class="recipe-cell quest-item" aria-label="Craft Beacon" aria-description="Requires 1 Iron and 1 Scrap" aria-keyshortcuts="F" type="button"></button>
+  </div>
+  <button id="subtitle" hidden aria-keyshortcuts="Enter Space">
+    <span class="portrait" aria-hidden="true">
+      <img src="./assets/scout-portrait-L2oao6uh.png" alt="">
+      <svg viewBox="0 0 96 96" fill="none">
+        <circle cx="48" cy="48" r="31" fill="#624e83" stroke="#b09bd9" stroke-width="2"/>
+        <ellipse cx="48" cy="48" rx="45" ry="15" transform="rotate(-32 48 48)" stroke="#8aeaff" stroke-width="3"/>
+        <path fill="#ffde8d" transform="translate(27 30)" d="M1 30 17 3h7L8 30zm13 0 12-20 13 20h-8l-5-8-5 8z"/>
+        <circle cx="82" cy="21" r="5" fill="#fff5ce"/>
+      </svg>
+    </span>
+    <strong id="subtitle-speaker"></strong><span id="subtitle-line" aria-live="polite"></span><small>▸</small></button>
   <div id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialog-title">
     <button class="brand" id="reset-cheat" title="Tap three times to restart" aria-label="Meridian Survivor. Tap three times to restart">
       <svg viewBox="0 0 40 34" aria-hidden="true"><path d="M1 30 17 3h7L8 30zm13 0 12-20 13 20h-8l-5-8-5 8z"/></svg>
-      <b>MERIDIAN</b><span>SURVIVOR</span>
+      <b>MERIDIAN</b><span>III</span>
     </button>
     <h2 id="dialog-title">Paused</h2>
     <p id="controls">WASD or arrows to move. Shift to walk.</p>
-    <button id="resume">Resume</button><button id="restart">Restart</button>
-    <a id="mode-link" href="?mode=range">Чит · Перейти на полигон</a>
+    <button id="resume">Continue</button><button id="restart">Restart</button>
+    <a id="mode-link" href="?mode=range">Training range</a>
   </section></div>
-  <div id="loading"><b>MERIDIAN <em>SURVIVOR</em></b><span id="load-message">Loading valley…</span></div>
+  <div id="loading"><b>MERIDIAN <em>III</em></b><span id="load-message">Preparing expedition…</span></div>
 </body></html>
