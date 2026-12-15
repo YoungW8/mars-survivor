@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#202521"><title>Meridian III · After the Fall</title>
+  <meta name="theme-color" content="#1b2226"><title>Meridian III · After the Fall</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BHcarI-P.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-D3kQdfBL.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CIKYEQig.css">
+  <script type="module" crossorigin src="./assets/index-BkPqlqPt.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-C9DYCBoA.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-n_pZ-FLr.css">
 </head>
 <body>
   <main id="home" hidden>
@@ -27,20 +27,20 @@
   <header>
 
     <select id="sector" aria-label="Select sector" hidden></select>
-    <button id="pause" aria-label="Pause and settings" title="Pause and settings">Ⅱ</button>
+    <button id="pause" aria-label="Pause and settings" title="Pause and settings"><svg aria-hidden="true" viewBox="0 0 64 64" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="9" width="15" height="46" rx="5" stroke="#14171b" stroke-width="4" fill="#fffefa"/><rect x="37" y="9" width="15" height="46" rx="5" stroke="#14171b" stroke-width="4" fill="#fffefa"/></svg></button>
   </header>
   <div class="hud-left"><section class="brief" tabindex="0" role="button" aria-label="Face the target">
-    <h1><span id="quest-art" aria-hidden="true">◆</span><span id="objective" aria-live="polite">Landing</span></h1>
+    <h1><span id="quest-art" aria-hidden="true">◆</span><span class="goal-copy"><small>Mission</small><span id="objective" aria-live="polite">Landing</span></span></h1>
     <p id="hint" hidden></p>
-    <div id="cut" hidden><label for="cut-meter"><span id="work-label">Cutting seam</span> <span id="cut-percent"></span></label>
-      <progress id="cut-meter" max="100" value="0"></progress></div>
-    <button id="ride" hidden>Get off</button>
   </section>
     <div class="suit" aria-label="Suit status">
-      <div class="gauge hp"><b>HP</b><meter min="0" max="100" value="100" aria-label="Health"></meter><strong>100</strong></div>
-      <div class="gauge air"><b>O₂</b><meter id="oxygen-meter" min="0" max="100" value="100" aria-label="Oxygen"></meter><strong id="oxygen">100</strong></div>
+      <div class="gauge hp"><svg class="rim" viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="44" fill="#1b2226"/><circle cx="45" cy="45" r="25" fill="#fffdf0"/><circle class="fill" cx="45" cy="45" r="33" fill="none" stroke-width="9" stroke-linecap="round" transform="rotate(-90 45 45)" pathLength="100" stroke-dasharray="100 101"/></svg><b><svg aria-hidden="true" viewBox="0 0 64 64" stroke-linecap="round" stroke-linejoin="round"><path d="M32 57Q2 38 3 21C4 6 22 3 32 16C42 3 60 6 61 21Q62 38 32 57Z" fill="#ff3e39" stroke="#14171b" stroke-width="4"/><path d="M11 23Q12 14 21 16" fill="none" stroke="#ffe5ef" stroke-width="5"/><ellipse cx="47" cy="17" rx="3" ry="3" fill="#ffecf6" stroke="#14171b" stroke-width="0"/></svg></b><meter min="0" max="100" value="100" aria-label="Health"></meter><strong>100</strong></div>
+      <div class="gauge air"><svg class="rim" viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="44" fill="#1b2226"/><circle cx="45" cy="45" r="25" fill="#fffdf0"/><circle class="fill" cx="45" cy="45" r="33" fill="none" stroke-width="9" stroke-linecap="round" transform="rotate(-90 45 45)" pathLength="100" stroke-dasharray="100 101"/></svg><b>O₂</b><meter id="oxygen-meter" min="0" max="100" value="100" aria-label="Oxygen"></meter><strong id="oxygen">100</strong></div>
       <span id="air-status" role="status"></span></div>
   </div>
+    <div id="cut" hidden><svg class="rim" viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="44" fill="#1b2226"/><circle cx="45" cy="45" r="25" fill="#fffdf0"/><circle class="fill" cx="45" cy="45" r="33" fill="none" stroke-width="9" stroke-linecap="round" transform="rotate(-90 45 45)" pathLength="100" stroke-dasharray="100 101"/></svg><i aria-hidden="true"></i><label for="cut-meter"><span id="work-label">Cutting seam</span> <span id="cut-percent"></span></label>
+      <progress id="cut-meter" max="100" value="0"></progress></div>
+    <button id="ride" hidden aria-label="Get off"><svg aria-hidden="true" viewBox="0 0 64 64" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="7" width="28" height="50" rx="5" stroke="#14171b" stroke-width="4" fill="#466379"/><path d="M24 32H56M45 20L56 32L45 44" fill="none" stroke="#14171b" stroke-width="14"/><path d="M24 32H56M45 20L56 32L45 44" fill="none" stroke="#fff" stroke-width="7"/></svg><span>Get off</span></button>
   <div id="container-marker" aria-hidden="true" hidden>▼</div>
   <div id="stick" aria-label="Movement stick"><div></div></div>
   <section id="vehicle-actions" class="range-station" aria-labelledby="vehicle-name" hidden>
@@ -75,12 +75,7 @@
   <button id="subtitle" hidden aria-keyshortcuts="Enter Space">
     <span class="portrait" aria-hidden="true">
       <img src="./assets/scout-portrait-L2oao6uh.png" alt="">
-      <svg viewBox="0 0 96 96" fill="none">
-        <circle cx="48" cy="48" r="31" fill="#624e83" stroke="#b09bd9" stroke-width="2"/>
-        <ellipse cx="48" cy="48" rx="45" ry="15" transform="rotate(-32 48 48)" stroke="#8aeaff" stroke-width="3"/>
-        <path fill="#ffde8d" transform="translate(27 30)" d="M1 30 17 3h7L8 30zm13 0 12-20 13 20h-8l-5-8-5 8z"/>
-        <circle cx="82" cy="21" r="5" fill="#fff5ce"/>
-      </svg>
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="36" fill="#ffdf73"/><g transform="rotate(-12 40 40)"><rect x="34" y="46" width="12" height="22" rx="3" fill="#ff9e39" stroke="#1b2226" stroke-width="3"/><path d="M19 66Q40 52 61 66" stroke="#1b2226" fill="#fff" stroke-width="4"/><path d="M12 19Q3 66 57 60Z" fill="#fff6d2" stroke="#1b2226" stroke-width="4"/><path d="M25 51L45 31" stroke="#1b2226" stroke-width="5"/><circle cx="46" cy="30" r="7" fill="#ff5241" stroke="#1b2226" stroke-width="3"/><path d="M43 15Q59 15 59 31M45 6Q67 7 68 29" stroke="#dc522f" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg>
     </span>
     <strong id="subtitle-speaker"></strong><span id="subtitle-line" aria-live="polite"></span><small>▸</small></button>
   <div id="overlay" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialog-title">
