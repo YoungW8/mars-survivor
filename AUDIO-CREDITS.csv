@@ -1,0 +1,122 @@
+﻿Событие;Файл;Автор;Исходник;Источник;Лицензия исходника
+ui.launch;157_start_ekspeditsii.ogg;;;;Новый синтез
+flight.spool;072_raskrutka_turbin.ogg;LOVEBURD;TURB HELI SPINUP 01.wav;https://freesound.org/people/LOVEBURD/sounds/329614/;CC0
+flight.thrust;073_tyaga_korablya_loop.ogg;Kenney;spaceEngineLow_001.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+flight.turbine;074_turbina_loop.ogg;Kenney;engineCircular_002.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+flight.approach;075_podlyot_meteorita.ogg;DJT4NN3R;whoosh_long_low.wav;https://freesound.org/people/DJT4NN3R/sounds/449990/;CC0
+flight.hit;076_udar_po_korablyu.ogg;Kenney;explosionCrunch_001.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+flight.fault;077_otkaz_dvigatelya.ogg;johnfilmsia;HARD_DRIVE_FAILURE-2;https://freesound.org/people/johnfilmsia/sounds/860384/;CC0
+flight.entry;079_vkhod_v_atmosferu_loop.ogg;Pack489;Fokker 50 Turboprop Aircraft Taxi and Takeoff.mp3;https://freesound.org/people/Pack489/sounds/457131/;CC0
+flight.chute;081_raskrytie_parashyuta.ogg;CHallSmith;Wild Cloth Movement for Foley;https://freesound.org/people/CHallSmith/sounds/870604/;CC0
+flight.impact;082_udar_s17_o_grunt.ogg;Kenney;explosionCrunch_004.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+flight.skid;083_skol_zhenie_korpusa_loop.ogg;bsumusictech;Sheet metal shake and drag.wav;https://freesound.org/people/bsumusictech/sounds/62332/;CC0
+flight.pilot;084_prizemlenie_scout.ogg;Elements-Library;Hard Impact on Sand;https://freesound.org/people/Elements-Library/sounds/683788/;CC0
+flight.detach;085_ottseplenie_parashyuta.ogg;vulkanbruder;Button Click;https://freesound.org/people/vulkanbruder/sounds/850472/;CC0
+scout.walk;005_shag_po_pesku.ogg;Peludo;sand.mp3;https://opengameart.org/content/water-splash-and-sand-footsteps;CC0
+scout.run;006_beg_po_pesku.ogg;Peludo;sand.mp3;https://opengameart.org/content/water-splash-and-sand-footsteps;CC0
+scout.stop;007_rezkaya_ostanovka.ogg;gerfaut83;bike-skid.wav;https://freesound.org/people/gerfaut83/sounds/185346/;CC0
+nature.wind;009_veter_doliny_loop.ogg;SketchMan3;wind.ogg;https://opengameart.org/content/wind-whoosh-loop;CC0
+nature.ice;148_vskrytie_l_da.ogg;;;;Новый синтез
+nature.flow;149_pervyy_potok.ogg;Peludo;splash.wav;https://opengameart.org/content/water-splash-and-sand-footsteps;CC0
+nature.river;150_reka_loop.ogg;RandomMind;river.mp3;https://opengameart.org/content/sea-and-river-wave-sounds;CC0
+nature.lake;151_ozero_loop.ogg;RandomMind;river.mp3;https://opengameart.org/content/sea-and-river-wave-sounds;CC0
+nature.grove;152_roshcha_loop.ogg;;;;Новый синтез
+air.low;001_malo_kisloroda.ogg;Ethraiel;Soft Alert.wav;https://freesound.org/people/Ethraiel/sounds/362650/;CC0
+air.critical;002_kriticheskiy_zapas.ogg;TimWalters;low_alarm.wav;https://freesound.org/people/TimWalters/sounds/420475/;CC0
+air.empty;003_kislorod_zakonchilsya.ogg;colorsCrimsonTears;Power off;https://freesound.org/people/colorsCrimsonTears/sounds/532291/;CC0
+air.seal;004_germetizatsiya.ogg;o_ciz;Valve_1(air, release).wav;https://freesound.org/people/o_ciz/sounds/475427/;CC0
+air.pack;089_kislorodnyy_ryukzak.ogg;Artninja;Seat_belt_clicking_sounds.mp3;https://freesound.org/people/Artninja/sounds/699993/;CC0
+air.breath;092_dykhanie_v_shleme_loop.ogg;helenavelikaja;Slow Breathing (Woman);https://freesound.org/people/helenavelikaja/sounds/361923/;CC0
+tool.charge;010_zaryad_rezaka.ogg;This_Is_A_Hoax;Drill.wav;https://freesound.org/people/This_Is_A_Hoax/sounds/354106/;CC0
+tool.cut;011_luch_rezaka_loop.ogg;fkunze;Fracking.ND.DrillRig.Whine.mp3;https://freesound.org/people/fkunze/sounds/407454/;CC0
+tool.contact;012_kontakt_lucha_loop.ogg;klangfabrik;plasma cutting torch.wav;https://freesound.org/people/klangfabrik/sounds/211949/;CC0
+tool.scrap;014_srez_obshivki.ogg;C-V;Plasma Cutter 01;https://freesound.org/people/C-V/sounds/733483/;CC0
+tool.resist;015_titan_ne_poddayotsya.ogg;ldezem;Angle grinder - Fein 230mm - Stop 4 time;https://freesound.org/people/ldezem/sounds/386091/;CC0
+tool.start;016_zapusk_t118.ogg;stomachache;Electric Drill;https://freesound.org/people/stomachache/sounds/262213/;CC0
+tool.drill;017_rabota_t118_loop.ogg;davidkyoku;Electric drill sound;https://freesound.org/people/davidkyoku/sounds/157730/;CC0
+tool.magnet;019_magnitnoe_prityazhenie.ogg;DJT4NN3R;whoosh_short_low.wav;https://freesound.org/people/DJT4NN3R/sounds/449992/;CC0
+tool.equip;091_smena_instrumenta.ogg;Kenney;close_004.ogg;https://opengameart.org/content/interface-sounds;CC0
+ore.metal;021_metallolom.ogg;Kenney;impactMetal_001.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+ore.iron;022_zhelezo.ogg;loganzsound;Metal Plate Hit 2;https://freesound.org/people/loganzsound/sounds/784153/;CC0
+ore.limestone;023_izvestnyak.ogg;loganzsound;Concrete Breaks Several Denoised;https://freesound.org/people/loganzsound/sounds/843339/;CC0
+ore.copper;024_med.ogg;BMacZero;bong.wav;https://opengameart.org/content/metal-impact-sounds;CC0
+ore.quartz;025_kvarts.ogg;Kenney;glass_003.ogg;https://opengameart.org/content/interface-sounds;CC0
+ore.bauxite;026_boksit.ogg;iwanPlays;Bricks/Stones/Rocks/Gravel Falling;https://freesound.org/people/iwanPlays/sounds/567249/;CC0
+ore.titanium;027_titan.ogg;NachtmahrTV;Metal impact;https://freesound.org/people/NachtmahrTV/sounds/556693/;CC0
+ore.land;028_padenie_obraztsa.ogg;SoundGuy1billione;Rock drop, rock foley;https://freesound.org/people/SoundGuy1billione/sounds/666673/;CC0
+cargo.full;032_net_mesta.ogg;Qvantor;Low Battery Warning;https://freesound.org/people/Qvantor/sounds/882939/;CC0
+cargo.transfer;033_peredacha_na_sklad_loop.ogg;lagezon;cardboard_factory_machine-006.wav;https://freesound.org/people/lagezon/sounds/232875/;CC0
+cargo.take;119_podbor_resursov_i_predmetov.ogg;;;;Новый синтез
+cargo.load;136_pogruzka.ogg;BMacZero;thud.wav;https://opengameart.org/content/metal-impact-sounds;CC0
+cargo.unload;137_razgruzka.ogg;;;;Новый синтез
+bike.mount;036_posadka_na_bayk.ogg;evsecrets;Seat belt pulling and clicking;https://freesound.org/people/evsecrets/sounds/170743/;CC0
+bike.start;037_zapusk_bayka.ogg;qubodup;Mechanism Activation Sequence;https://freesound.org/people/qubodup/sounds/752067/;CC0
+bike.engine;038_dvigatel_bayka_loop.ogg;Kenney;engineCircular_001.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+bike.brake;041_tormozhenie.ogg;loganzsound;tire_skid_01;https://freesound.org/people/loganzsound/sounds/774264/;CC0
+bike.impact;042_stolknovenie.ogg;Kenney;impactMetal_003.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+bike.exit;044_speshivanie.ogg;Kenney;close_003.ogg;https://opengameart.org/content/interface-sounds;CC0
+scan.select;045_vybor_resursa.ogg;Kenney;click_004.ogg;https://opengameart.org/content/interface-sounds;CC0
+scan.survey;046_skanirovanie_mestnosti.ogg;opticaillusions;Weird Technology.wav;https://freesound.org/people/opticaillusions/sounds/545915/;CC0
+scan.found;047_zalezhi_naydeny.ogg;Kenney;confirmation_004.ogg;https://opengameart.org/content/interface-sounds;CC0
+scan.beacon;049_raskrytie_mayaka.ogg;Kenney;doorOpen_002.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+scan.pulse;050_impul_s_mayaka.ogg;Kenney;question_001.ogg;https://opengameart.org/content/interface-sounds;CC0
+scan.ship;102_skanirovanie_s_korablya.ogg;TommasoMotteran;Alien Bio Scan - Scanner UI SFX - Short;https://freesound.org/people/TommasoMotteran/sounds/859535/;CC0
+scan.install;103_montazh_skanera.ogg;Kenney;doorOpen_000.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+scan.ready;104_skaner_gotov.ogg;Kenney;confirmation_002.ogg;https://opengameart.org/content/interface-sounds;CC0
+base.hatch;035_priyomnyy_lyuk.ogg;Kenney;doorOpen_001.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+base.yard;051_gul_bazy_loop.ogg;peridactyloptrix;Building site exterior ambience 1;https://freesound.org/people/peridactyloptrix/sounds/221923/;CC0
+base.bench;052_press_verstaka.ogg;Kenney;impactMetal_002.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+base.work;053_rabota_verstaka_loop.ogg;Qvantor;Factory Machine Loop 120 BPM;https://freesound.org/people/Qvantor/sounds/883871/;CC0
+base.repair;055_svarka_loop.ogg;craigsmith;G32-12-Arc Welding.wav;https://freesound.org/people/craigsmith/sounds/438496/;CC0
+base.furnace;057_plavka_loop.ogg;magnuswaker;Flame Loop;https://freesound.org/people/magnuswaker/sounds/581078/;CC0
+base.alloy;058_vydacha_slitka.ogg;BMacZero;bing.wav;https://opengameart.org/content/metal-impact-sounds;CC0
+base.plans;059_chertyozh_poluchen.ogg;Kenney;confirmation_003.ogg;https://opengameart.org/content/interface-sounds;CC0
+base.analysis;120_analiz_sredy.ogg;DeppStudios1977;Hospital Machine Beeping;https://freesound.org/people/DeppStudios1977/sounds/790709/;CC0
+base.part;125_ustanovka_detali.ogg;Kenney;impactMetal_000.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+base.platform;126_vydvizhenie_platformy_loop.ogg;Kenney;spaceEngineSmall_004.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+field.load;061_pogruzka_komplekta.ogg;evsecrets;Seat belt pulling and clicking;https://freesound.org/people/evsecrets/sounds/170743/;CC0
+field.place;062_vygruzka_komplekta.ogg;"BMacZero; Peludo";"thud3.wav; sand_footsteps_0.mp3";"https://opengameart.org/content/metal-impact-sounds; https://opengameart.org/content/water-splash-and-sand-footsteps";CC0
+field.online;063_ustanovka_zapushchena.ogg;MamickaBeeGames;Electric Power Switch Activate SFX;https://freesound.org/people/MamickaBeeGames/sounds/800355/;CC0
+field.foundation;142_sborka_osnovaniya_loop.ogg;;;;Новый синтез
+field.assembly;143_sborka_mekhanizma_loop.ogg;;;;Новый синтез
+field.startup;144_pusk_ustanovki.ogg;;;;Новый синтез
+field.processor;145_atmosfernyy_protsessor_loop.ogg;;;;Новый синтез
+field.bioreactor;146_bioreaktor_loop.ogg;;;;Новый синтез
+field.iceDrill;147_ledovyy_bur_loop.ogg;;;;Новый синтез
+field.hull;153_demontazh_obshivki.ogg;Kenney;impactMetal_004.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+field.engine;154_izvlechenie_dvigatelya.ogg;;;;Новый синтез
+field.ready;155_gotovnost_k_stroitel_stvu_kosmoporta.ogg;;;;Новый синтез
+menu.click;064_nazhatie_knopki.ogg;Kenney;click_001.ogg;https://opengameart.org/content/interface-sounds;CC0
+menu.open;065_otkrytie_paneli.ogg;Kenney;close_002.ogg;https://opengameart.org/content/interface-sounds;CC0
+menu.tab;067_pereklyuchenie_vkladki.ogg;Kenney;click_003.ogg;https://opengameart.org/content/interface-sounds;CC0
+menu.denied;068_deystvie_nedostupno.ogg;Kenney;error_002.ogg;https://opengameart.org/content/interface-sounds;CC0
+menu.focus;069_fokus_na_tseli.ogg;Kenney;pluck_001.ogg;https://opengameart.org/content/interface-sounds;CC0
+menu.task;070_novaya_zadacha.ogg;Kenney;select_006.ogg;https://opengameart.org/content/interface-sounds;CC0
+menu.complete;071_tsel_vypolnena.ogg;Qvantor;Stage Clear;https://freesound.org/people/Qvantor/sounds/878611/;CC0
+radio.check;094_diagnostika_ratsii.ogg;RutgerMuller;Radio Noise.wav;https://freesound.org/people/RutgerMuller/sounds/50750/;CC0
+radio.fix;096_remont_ratsii.ogg;Kenney;click_005.ogg;https://opengameart.org/content/interface-sounds;CC0
+radio.link;097_svyaz_vosstanovlena.ogg;SEF7;Walkie Talkie power on;https://freesound.org/people/SEF7/sounds/701327/;CC0
+radio.call;098_vkhodyashchiy_vyzov.ogg;SamsterBirdies;Beep warning;https://freesound.org/people/SamsterBirdies/sounds/467882/;CC0
+radio.scout;099_kanal_scout.ogg;Kenney;click_002.ogg;https://opengameart.org/content/interface-sounds;CC0
+radio.meridian;100_kanal_meridiana.ogg;bruce965;Walkie Talkie - Transmission Start;https://freesound.org/people/bruce965/sounds/321905/;CC0
+drop.orbit;105_orbital_nyy_nositel_loop.ogg;Kenney;spaceEngineLow_004.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+drop.feet;110_vydvizhenie_opor.ogg;Yoyodaman234;Tilt Train Door Close 2B;https://freesound.org/people/Yoyodaman234/sounds/349137/;CC0
+drop.bridge;113_stykovochnyy_uzel_loop.ogg;Nox_Sound;Machine_Motor_Pump_Idle_Engine_Stereo_01.wav;https://freesound.org/people/Nox_Sound/sounds/529216/;CC0
+drop.join;114_stykovka_moduley.ogg;Kenney;impactMetal_004.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+drop.power;115_podacha_pitaniya.ogg;Moulaythami;Switch-088;https://freesound.org/people/Moulaythami/sounds/842478/;CC0
+vehicle.gear;128_reduktor_loop.ogg;What4candles;Motorcycle chain & gear box.mp3;https://freesound.org/people/What4candles/sounds/449441/;CC0
+vehicle.trike;132_motor_baggi_i_tritsikla_loop.ogg;Kenney;engineCircular_000.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+vehicle.rover;133_motor_rovera_loop.ogg;Kenney;spaceEngineLow_002.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+vehicle.door;134_dver_kabiny.ogg;;;;Новый синтез
+vehicle.stairs;135_lestnitsa_rovera.ogg;;;;Новый синтез
+vehicle.mine;139_privod_dobychi_loop.ogg;;;;Новый синтез
+vehicle.strike;140_udar_ustanovki.ogg;Kenney;lowFrequency_explosion_000.ogg;https://opengameart.org/content/sci-fi-sounds;CC0
+range.sector;159_smena_sektora.ogg;;;;Новый синтез
+range.gate;160_vorota_trassy.ogg;;;;Новый синтез
+range.finish;161_finish.ogg;;;;Новый синтез
+range.supply;162_vydacha_resursov.ogg;Kenney;drop_002.ogg;https://opengameart.org/content/interface-sounds;CC0
+range.solar;163_solnechnaya_panel.ogg;;;;Новый синтез
+range.antenna;164_antenna.ogg;;;;Новый синтез
+range.hab;165_zhiloy_modul.ogg;;;;Новый синтез
+range.replay;166_zapusk_povtora.ogg;;;;Новый синтез
+range.view;167_smena_vida.ogg;Kenney;back_003.ogg;https://opengameart.org/content/interface-sounds;CC0
