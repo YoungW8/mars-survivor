@@ -4,9 +4,9 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#1b2226"><title>Meridian III · After the Fall</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BtWOwwLp.js"></script>
+  <script type="module" crossorigin src="./assets/index-qwhOqhot.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CTy6STRF.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-b_Kw40Nc.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-SCm_aTzr.css">
 </head>
 <body>
   <main id="home" hidden>
@@ -95,7 +95,20 @@
     <h2 id="dialog-title">Paused</h2>
     <p id="controls">WASD or arrows to move. Shift to walk.</p>
     <button id="resume">Continue</button>
-    <button id="top-down" aria-pressed="false">Top-down demo · Off</button>
+    <div id="play-settings">
+      <div id="camera-modes" role="group" aria-label="Camera and steering">
+        <button data-mode="classic">Classic</button>
+        <button data-mode="free">Free</button>
+        <button data-mode="steering">Steering</button>
+        <button data-mode="adventure">Adventure</button>
+        <button data-mode="adaptive">Adaptive</button>
+        <button data-mode="topDown" id="top-down">Top-down</button>
+      </div>
+      <div id="stick-options">
+        <button id="floating">Floating stick</button>
+        <button id="assist">Tap assist</button>
+      </div>
+    </div>
     <button id="sound-toggle" aria-pressed="true" hidden>Sound on</button>
     <button id="restart">Reset progress</button>
   </section>
